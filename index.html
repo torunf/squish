@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squish — HEIC to JPG Converter for iPhone</title>
+<meta name="description" content="Squish converts iPhone photos to JPG or PNG, resizes and compresses them — entirely on your device. Free, no ads, no uploads.">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1b1b1f; --muted: #6b6b76;
+    --accent: #ff5a3c; --card: #f5f5f7; --line: #e4e4e9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101014; --fg: #f2f2f5; --muted: #9a9aa6; --card: #1b1b21; --line: #2a2a33; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { text-align: center; margin-bottom: 48px; }
+  .icon {
+    width: 104px; height: 104px; border-radius: 24px; margin: 0 auto 20px;
+    background: linear-gradient(135deg, #ff8f6b, #ff4a2c);
+    display: grid; place-items: center;
+  }
+  .icon svg { width: 62px; height: 62px; }
+  h1 { font-size: 34px; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .tagline { color: var(--muted); margin: 0; font-size: 19px; }
+  h2 { font-size: 21px; margin: 40px 0 12px; letter-spacing: -0.01em; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 16px; padding: 20px 24px; margin: 24px 0;
+  }
+  a { color: var(--accent); }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line);
+           color: var(--muted); font-size: 15px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="icon">
+      <svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round">
+        <rect x="20" y="38" width="60" height="24" rx="9"/>
+        <path d="M50 8v14M50 92V78" stroke-width="7"/>
+        <path d="M42 22l8 9 8-9M42 78l8-9 8 9" stroke-width="7" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <h1>Squish</h1>
+    <p class="tagline">HEIC to JPG, resize and compress — all on your iPhone.</p>
+  </header>
+
+  <p>
+    iPhone photos are saved as HEIC, which Windows, older software and many websites
+    still can't open. Squish converts them to JPG or PNG, resizes them, and compresses
+    them to fit any upload limit. Nothing is ever uploaded: the app has no servers and
+    makes no network requests at all.
+  </p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>HEIC → JPG or PNG; also reads WebP, TIFF, BMP, JPG and PNG</li>
+    <li>Compress with a quality slider, or to a target size such as “under 2 MB”</li>
+    <li>Resize by preset size or percentage, aspect ratio always preserved</li>
+    <li>Remove GPS location — or all EXIF data — before sharing</li>
+    <li>Batch conversion, ZIP import and export, Photos and Files export</li>
+    <li>Convert from the Photos share sheet, or automate with Shortcuts</li>
+  </ul>
+
+  <div class="card">
+    <strong>Free, with no ads and no in-app purchases.</strong><br>
+    No account, no watermarks, no file limits.
+  </div>
+
+  <h2 id="support">Support</h2>
+  <p>
+    Questions, bugs or feature requests? Email
+    <a href="mailto:ftorun@gmail.com">ftorun@gmail.com</a> and please mention your
+    iOS version and what you were converting — that is usually enough to reproduce a problem.
+  </p>
+
+  <h2>Frequently asked</h2>
+  <p><strong>Are my photos uploaded anywhere?</strong><br>
+    No. All conversion happens on your device with Apple's own ImageIO framework.
+    The app contains no networking code.</p>
+  <p><strong>Why is my converted JPG bigger than the HEIC?</strong><br>
+    HEIC is a more efficient format, so converting to JPG at high quality can increase
+    the file size. Lower the quality slider, set a target size, or resize the photo.</p>
+  <p><strong>Can it convert to WebP?</strong><br>
+    Squish reads WebP but cannot write it — iOS has no built-in WebP encoder.</p>
+  <p><strong>Where did my converted photos go?</strong><br>
+    Wherever you exported them: the Photos library, the Files app, or the app you shared
+    them to. Squish keeps nothing after you leave the screen.</p>
+
+  <footer>
+    <a href="privacy/">Privacy Policy</a> · © 2026 Furkan Torun
+  </footer>
+</div>
+</body>
+</html>
